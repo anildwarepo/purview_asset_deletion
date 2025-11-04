@@ -37,9 +37,9 @@ PURVIEW_ACCOUNT_NAME=your-purview-account-name
 
 ### 3. Azure Permissions
 The authenticated principal (user or service principal) needs:
-- **Purview Data Reader** role on the Purview account
-- **Purview Data Curator** role on the Purview account (for delete operations)
-- **Fabric Admin** or appropriate permissions to read Fabric workspaces and reports
+- **Purview Data Reader** role on the Data Map collection in the Purview account.
+- **Purview Data Curator** role on the Data Map collection in the Purview account (for delete operations).
+- **Fabric Admin** or appropriate permissions to read Fabric workspaces and reports.
 
 ## Installation
 
