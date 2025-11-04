@@ -26,7 +26,7 @@ You need one of the following authentication methods:
 az login
 ```
 
-#### Option B: Service Principal Authentication
+#### Option B: Service Principal Authentication (Optional)
 Create a `.env` file in the project root with the following variables:
 ```env
 AZURE_TENANT_ID=your-tenant-id
@@ -58,7 +58,7 @@ The authenticated principal (user or service principal) needs:
    ```powershell
    
    # git clone the repository if you haven't already
-   git clone 
+   git clone https://github.com/anildwarepo/purview_asset_deletion
 
    # Navigate to the project directory
    cd c:\source\repos\purview_asset_deletion
